@@ -41,16 +41,21 @@ android {
 }
 
 dependencies {
+    // 🔹 Firebase: BoM oficial (versión recomendada por Firebase)
+    implementation(platform("com.google.firebase:firebase-bom:32.4.1"))
+
+    // Librerías Firebase SIN -ktx, tal como dice la documentación
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-database")
+
+    // 🔹 AndroidX y UI (estos ya los tenías)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
-    implementation(libs.firebase.database.ktx)
+    implementation("androidx.viewpager2:viewpager2:1.0.0")
+
+    // 🔹 Tests
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-    implementation(platform("com.google.firebase:firebase-bom:33.6.0")) // Firebase BoM
-    implementation("com.google.firebase:firebase-database-ktx")         // Realtime Database
-    implementation ("androidx.viewpager2:viewpager2:1.0.0")
-    implementation ("com.google.firebase:firebase-auth:22.1.1")
-
 }

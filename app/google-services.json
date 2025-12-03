@@ -1,14 +1,14 @@
 {
   "project_info": {
-    "project_number": "1029996298991",
-    "firebase_url": "https://casadomotica-c01a8-default-rtdb.firebaseio.com",
-    "project_id": "casadomotica-c01a8",
-    "storage_bucket": "casadomotica-c01a8.firebasestorage.app"
+    "project_number": "670830625654",
+    "firebase_url": "https://iot-smarty-default-rtdb.firebaseio.com",
+    "project_id": "iot-smarty",
+    "storage_bucket": "iot-smarty.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:1029996298991:android:f70bf5b04f26efa8e8511a",
+        "mobilesdk_app_id": "1:670830625654:android:77bb886854171abe92b057",
         "android_client_info": {
           "package_name": "com.upao.HomeSecurity"
         }
@@ -16,7 +16,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDaETIZcVivaRuHFZAR6cuUwqeS2Imi1S4"
+          "current_key": "AIzaSyBLrMBlVjKzHWheOxvReNJ7OE6fqO9LxpY"
         }
       ],
       "services": {
